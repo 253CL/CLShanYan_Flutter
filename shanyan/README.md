@@ -1,4 +1,4 @@
-# flutter 2.3.4 集成文档
+# flutter 2.3.5 集成文档
 
 注：「[插件示例代码地址](https://github.com/253CL/CLShanYan_Flutter)」<br />
 
@@ -6,7 +6,7 @@
 
 ## 概述
 
-本文是闪验SDK_flutter **v2.3.4**版本的接入文档，用于指导SDK的使用方法。<br />
+本文是闪验SDK_flutter **v2.3.5**版本的接入文档，用于指导SDK的使用方法。<br />
 
 <a name="65lmE"></a>
 
@@ -24,11 +24,13 @@
 
 - github 集成
 
-```dart
-dependencies:shanyan:git:url: git: //github.com/253CL/CLShanYan_Flutter.git
-path: shanyan
-ref: v2.3.4
-.2
+```yaml
+dependencies:
+  shanyan:
+    git:
+      url: git://github.com/253CL/CLShanYan_Flutter.git
+      path: shanyan
+      ref: v2.3.5.2
 ```
 
 <a name="UlDef"></a>

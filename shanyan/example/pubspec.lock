@@ -316,7 +316,7 @@ packages:
     source: hosted
     version: "2.2.0"
   shanyan:
-    dependency: "direct dev"
+    dependency: "direct main"
     description:
       path: ".."
       relative: true

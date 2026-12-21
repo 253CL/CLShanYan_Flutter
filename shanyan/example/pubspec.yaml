@@ -17,13 +17,13 @@ dependencies:
   build_resolvers: ^2.0.2
   #fluttertoast: ^8.1.2
 
+  shanyan:
+    path: ../
+
 dev_dependencies:
   flutter_test:
     sdk: flutter
   test: ^1.5.1
-
-  shanyan:
-    path: ../
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
